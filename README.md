@@ -1,1 +1,0 @@
-# RabbitMQ Microservices With CloudAMQP!
